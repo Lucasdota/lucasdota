@@ -19,7 +19,7 @@ text{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,san
 <rect x="32" y="76" width="796" height="12" rx="6" fill="#21262d"/>
 <g clip-path="url(#bar)"><g class="growx">
 <rect x="32.0" y="76" width="439.0" height="12" fill="#95BF47"/>
-<rect x="470.4" y="76" width="154.1" height="12" fill="#008060"/>
+<rect x="470.4" y="76" width="154.2" height="12" fill="#008060"/>
 <rect x="624.0" y="76" width="138.8" height="12" fill="#AEE9D1"/>
 <rect x="762.2" y="76" width="47.3" height="12" fill="#5E8E3E"/>
 <rect x="808.9" y="76" width="19.0" height="12" fill="#FFC453"/>

@@ -20,8 +20,8 @@ text{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,san
 <g clip-path="url(#bar)"><g class="growx">
 <rect x="32.0" y="76" width="432.9" height="12" fill="#95BF47"/>
 <rect x="464.3" y="76" width="152.6" height="12" fill="#008060"/>
-<rect x="616.2" y="76" width="140.7" height="12" fill="#AEE9D1"/>
-<rect x="756.3" y="76" width="51.4" height="12" fill="#5E8E3E"/>
+<rect x="616.3" y="76" width="140.8" height="12" fill="#AEE9D1"/>
+<rect x="756.5" y="76" width="51.3" height="12" fill="#5E8E3E"/>
 <rect x="807.2" y="76" width="20.7" height="12" fill="#FFC453"/>
 <rect x="827.3" y="76" width="1.3" height="12" fill="#4b5563"/>
 </g></g>
